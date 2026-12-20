@@ -1,0 +1,4 @@
+interface:
+  display_name: "機械選型報價 · Machinery Quotes"
+  short_description: "從客戶照片或文字找替代機型，整理可轉發的中英報價、補問和商品圖"
+  default_prompt: "用 $mechanical-quote-assistant 處理這筆詢價，先看照片和文字，再從我的型錄選型，給我可轉發的中英圖文或最少補問，核對事項分開列。"

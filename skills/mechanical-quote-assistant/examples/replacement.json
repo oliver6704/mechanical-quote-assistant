@@ -1,0 +1,29 @@
+{
+  "mode": "replacement",
+  "requirements": {
+    "kind": "pump",
+    "pumpType": "horizontal multistage",
+    "medium": "clean water",
+    "voltage": "230 V",
+    "phase": "1",
+    "frequency": "50 Hz",
+    "port": "1 in x 1 in",
+    "connection": "BSP female",
+    "mounting": "base 140 x 95 mm, centre 102 mm",
+    "duty": [
+      40,
+      26
+    ]
+  },
+  "offer": {
+    "brand": "Example Works",
+    "model": "FP-20A",
+    "specsVerified": true,
+    "fitVerified": true,
+    "unitPrice": "352.40",
+    "currency": "MYR",
+    "quantity": 2,
+    "warranty": "6 months / 6 個月",
+    "validUntil": "2000-01-01"
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "brand": "Example Works",
+    "model": "FP-20A",
+    "kind": "pump",
+    "pumpType": "horizontal multistage",
+    "medium": "clean water",
+    "power": "0.75 kW",
+    "voltage": "230 V",
+    "phase": "1",
+    "frequency": "50 Hz",
+    "port": "1 in x 1 in",
+    "connection": "BSP female",
+    "mounting": "base 140 x 95 mm, centre 102 mm",
+    "dutyPoints": [
+      [
+        25,
+        32
+      ],
+      [
+        40,
+        26
+      ],
+      [
+        55,
+        19
+      ]
+    ]
+  },
+  {
+    "brand": "Example Works",
+    "model": "FP-20B",
+    "kind": "pump",
+    "pumpType": "horizontal multistage",
+    "medium": "clean water",
+    "power": "0.75 kW",
+    "voltage": "400 V",
+    "phase": "3",
+    "frequency": "50 Hz",
+    "port": "1 in x 1 in",
+    "connection": "BSP female",
+    "mounting": "base 140 x 95 mm, centre 102 mm",
+    "dutyPoints": [
+      [
+        40,
+        26
+      ]
+    ]
+  },
+  {
+    "brand": "Example Works",
+    "model": "FP-20C",
+    "kind": "pump",
+    "pumpType": "horizontal multistage",
+    "medium": "clean water",
+    "power": "0.75 kW",
+    "voltage": "230 V",
+    "phase": "1",
+    "frequency": "50 Hz",
+    "port": "1 in x 1 in",
+    "connection": "BSP female",
+    "mounting": "base 140 x 95 mm, centre 102 mm",
+    "flowRate": "Max 55 L/min",
+    "head": "Max 32 m"
+  }
+]

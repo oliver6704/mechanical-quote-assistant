@@ -1,0 +1,12 @@
+{
+  "mode": "replacement",
+  "requirements": {
+    "kind": "pump",
+    "voltage": "230 V",
+    "phase": "1",
+    "frequency": "50 Hz",
+    "pumpType": "horizontal multistage",
+    "medium": "clean water",
+    "port": "1 in x 1 in"
+  }
+}
